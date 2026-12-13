@@ -2,7 +2,12 @@ import type { DayPayload } from "./db";
 
 /** Local/preview fallback when DATABASE_URL or ingest is not set yet. */
 export function samplePayload(): DayPayload {
-  const day = new Date().toISOString().slice(0, 10);
+  const day = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Zagreb",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
   return {
     day,
     synced_at: new Date().toISOString(),
