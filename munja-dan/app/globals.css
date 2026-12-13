@@ -1,0 +1,132 @@
+:root {
+  --bg: #12140f;
+  --bg2: #1b1e16;
+  --line: #2a2e22;
+  --ink: #efe7c8;
+  --muted: #9a9278;
+  --gold: #e2c15a;
+  --up: #7dce7a;
+  --down: #e06a5c;
+  --flat: #e2c15a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #1f2418 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #1a2214 0%, transparent 50%),
+    var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 18px 64px;
+}
+
+.brand {
+  font-family: "IBM Plex Serif", Georgia, serif;
+  font-size: clamp(2.4rem, 8vw, 3.4rem);
+  letter-spacing: 0.02em;
+  margin: 0 0 6px;
+  color: var(--gold);
+}
+
+.sub {
+  color: var(--muted);
+  margin: 0 0 28px;
+  font-size: 0.95rem;
+}
+
+.hero {
+  font-size: clamp(2.6rem, 10vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 8px 0 18px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.98rem;
+}
+
+.row span:last-child {
+  text-align: right;
+}
+
+h2 {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 28px 0 8px;
+}
+
+.up {
+  color: var(--up);
+}
+.down {
+  color: var(--down);
+}
+.flat {
+  color: var(--flat);
+}
+.muted {
+  color: var(--muted);
+}
+
+.banner {
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  background: var(--bg2);
+  border-left: 3px solid var(--gold);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+
+.days a {
+  padding: 6px 10px;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+
+.days a.on {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.trade {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.trade b {
+  display: block;
+  margin-bottom: 2px;
+}
